@@ -86,7 +86,7 @@ export default function PrivacyPolicyPage() {
               <li>• Имена (физически лица и представители на фирми)</li>
               <li>• Имейл адрес</li>
               <li>• Телефонен номер</li>
-              <li>• Информация от формата за контакт или чрез WhatsApp или Viber</li>
+              <li>• Информация от формата за контакт или чрез Viber</li>
               <li>• Счетоводни данни (ЕГН, ЕИК, финансова информация) — само при сключване на договор</li>
             </ul>
           </div>
@@ -104,7 +104,7 @@ export default function PrivacyPolicyPage() {
               </div>
               <div className="border-l-2 border-border pl-4">
                 <p className="font-semibold mb-1">Легитимен интерес (чл. 6, ал. 1, б. „е“ GDPR)</p>
-                <p className="text-muted-foreground text-sm">За отговор на запитвания чрез формата за контакт или чрез WhatsApp или Viber. Данните се използват единствено за отговор на запитването.</p>
+                <p className="text-muted-foreground text-sm">За отговор на запитвания чрез формата за контакт или чрез Viber. Данните се използват единствено за отговор на запитването.</p>
               </div>
               <div className="border-l-2 border-border pl-4">
                 <p className="font-semibold mb-1">Съгласие (чл. 6, ал. 1, б. „а“ GDPR)</p>

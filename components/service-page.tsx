@@ -7,7 +7,7 @@ import { LeadForm } from "@/components/lead-form"
 import { MobileCallBar } from "@/components/mobile-call-bar"
 import type { ServicePageData } from "@/lib/service-data"
 import { siteConfig } from "@/lib/site-config"
-import { WHATSAPP_URL } from "@/lib/contact-links"
+import { VIBER_URL } from "@/lib/contact-links"
 
 export function ServicePage({ service }: { service: ServicePageData }) {
   const serviceUrl = `${siteConfig.url}/${service.slug}`
@@ -72,7 +72,7 @@ export function ServicePage({ service }: { service: ServicePageData }) {
                   <Button size="lg" variant="secondary" asChild><Link href={formHref}>Поискайте оферта <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
                   <Button size="lg" variant="outline" className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background" asChild><a href={`tel:${siteConfig.phone}`}>{siteConfig.phoneDisplay}</a></Button>
                   {service.inlineForm && (
-                    <Button size="lg" variant="outline" className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background" asChild><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" />WhatsApp</a></Button>
+                    <Button size="lg" variant="outline" className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background" asChild><a href={VIBER_URL}><MessageCircle className="mr-2 h-4 w-4" />Viber</a></Button>
                   )}
                 </div>
               </div>

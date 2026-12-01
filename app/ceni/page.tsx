@@ -7,7 +7,7 @@ import { Footer } from "@/components/footer"
 import { LeadForm } from "@/components/lead-form"
 import { MobileCallBar } from "@/components/mobile-call-bar"
 import { siteConfig } from "@/lib/site-config"
-import { WHATSAPP_URL } from "@/lib/contact-links"
+import { VIBER_URL } from "@/lib/contact-links"
 
 export const metadata: Metadata = {
   title: { absolute: "Цени на счетоводни услуги | Total Profit" },
@@ -59,7 +59,7 @@ export default function PricingPage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button size="lg" variant="secondary" asChild><Link href="#form">Получете конкретна оферта <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
                 <Button size="lg" variant="outline" className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background" asChild><a href={`tel:${siteConfig.phone}`}>{siteConfig.phoneDisplay}</a></Button>
-                <Button size="lg" variant="outline" className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background" asChild><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" />WhatsApp</a></Button>
+                <Button size="lg" variant="outline" className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background" asChild><a href={VIBER_URL}><MessageCircle className="mr-2 h-4 w-4" />Viber</a></Button>
               </div>
             </div>
           </section>
