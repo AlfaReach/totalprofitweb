@@ -37,7 +37,7 @@ export function GDDMobileCTA() {
           className="flex-1 h-10 font-semibold text-sm"
           asChild
         >
-          <a href="tel:+359898252516" className="flex items-center justify-center gap-2">
+          <a href="tel:+359892900000" className="flex items-center justify-center gap-2">
             <Phone className="h-4 w-4" />
             Обадете се
           </a>

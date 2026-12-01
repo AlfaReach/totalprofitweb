@@ -89,9 +89,9 @@ export default function GDDPage() {
                   className="h-8 w-auto"
                 />
               </Link>
-              <a href="tel:+359898252516" className="hidden sm:flex items-center gap-2 text-sm font-semibold text-white/80 hover:text-white transition-colors">
+              <a href="tel:+359892900000" className="hidden sm:flex items-center gap-2 text-sm font-semibold text-white/80 hover:text-white transition-colors">
                 <Phone className="h-4 w-4" />
-                +359 898 252 516
+                +359 892 900 000
               </a>
             </div>
           </header>
@@ -216,8 +216,8 @@ export default function GDDPage() {
 
                   <p className="text-xs text-muted-foreground text-center pt-2">
                     Или се обадете директно на{' '}
-                    <a href="tel:+359898252516" className="font-semibold text-accent hover:underline">
-                      +359 898 252 516
+                    <a href="tel:+359892900000" className="font-semibold text-accent hover:underline">
+                      +359 892 900 000
                     </a>
                   </p>
                 </form>
@@ -302,7 +302,7 @@ export default function GDDPage() {
                 </a>
               </Button>
               <a
-                href="tel:+359898252516"
+                href="tel:+359892900000"
                 className="inline-flex items-center justify-center gap-2 rounded-md border border-white/30 bg-transparent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
                 <Phone className="h-4 w-4" />
@@ -326,7 +326,7 @@ export default function GDDPage() {
                 />
               </Link>
               <div className="flex flex-wrap gap-x-4 gap-y-2 justify-center">
-                <a href="tel:+359898252516" className="hover:text-foreground transition-colors">+359 898 252 516</a>
+                <a href="tel:+359892900000" className="hover:text-foreground transition-colors">+359 892 900 000</a>
                 <span className="text-border">|</span>
                 <a href="mailto:office@totalprofit.bg" className="hover:text-foreground transition-colors">office@totalprofit.bg</a>
                 <span className="text-border">|</span>

@@ -75,7 +75,7 @@ export default function PrivacyPolicyPage() {
               <li>ул. Димитър Буйнозов 7, ет. партер, Велико Търново</li>
             </ul>
             <div className="flex flex-col sm:flex-row gap-4">
-              <a href="tel:+359898252516" className="flex items-center gap-2 font-medium"><Phone className="h-4 w-4" />+359 898 252 516</a>
+              <a href="tel:+359892900000" className="flex items-center gap-2 font-medium"><Phone className="h-4 w-4" />+359 892 900 000</a>
               <a href="mailto:office@totalprofit.bg" className="flex items-center gap-2 font-medium"><Mail className="h-4 w-4" />office@totalprofit.bg</a>
             </div>
           </div>
@@ -173,8 +173,8 @@ export default function PrivacyPolicyPage() {
                 <Mail className="h-4 w-4" />office@totalprofit.bg
               </a>
               <span className="hidden sm:block text-background/30">|</span>
-              <a href="tel:+359898252516" className="flex items-center gap-2 font-medium text-background hover:text-background/80">
-                <Phone className="h-4 w-4" />+359 898 252 516
+              <a href="tel:+359892900000" className="flex items-center gap-2 font-medium text-background hover:text-background/80">
+                <Phone className="h-4 w-4" />+359 892 900 000
               </a>
             </div>
           </div>
@@ -189,7 +189,7 @@ export default function PrivacyPolicyPage() {
               <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WEBSITE%20LOGO-dRDyk9idK3ekP1XwkcLI5ZYa5TB5Ba.png" alt="Total Profit" width={140} height={38} className="h-8 w-auto" />
             </Link>
             <div className="flex items-center gap-4 text-sm text-muted-foreground">
-              <a href="tel:+359898252516">+359 898 252 516</a>
+              <a href="tel:+359892900000">+359 892 900 000</a>
               <span>|</span>
               <a href="mailto:office@totalprofit.bg">office@totalprofit.bg</a>
             </div>
