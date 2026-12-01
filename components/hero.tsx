@@ -10,7 +10,7 @@ export function Hero() {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden max-w-full">
       <div className="absolute inset-0 bg-gradient-to-br from-[#1a1a1a] via-[#252525] to-[#1a1a1a]" />
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-32 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-32 lg:px-8 lg:pt-24">
         {/* Badge sits centred above both columns. */}
         <div className="flex justify-center mb-8 lg:mb-12">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-white/80 backdrop-blur-sm border border-white/10">
