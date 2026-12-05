@@ -328,7 +328,7 @@ export default function GDDPage() {
               <div className="flex flex-wrap gap-x-4 gap-y-2 justify-center">
                 <a href="tel:+359892900000" className="hover:text-foreground transition-colors">+359 892 900 000</a>
                 <span className="text-border">|</span>
-                <a href="mailto:office@totalprofit.bg" className="hover:text-foreground transition-colors">office@totalprofit.bg</a>
+                <a href="mailto:totalprofitsofia@gmail.com" className="hover:text-foreground transition-colors">totalprofitsofia@gmail.com</a>
                 <span className="text-border">|</span>
                 <Link href="/privacy-policy" className="hover:text-foreground transition-colors">
                   Политика за поверителност

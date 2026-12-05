@@ -7,7 +7,7 @@ export const siteConfig = {
   url: "https://www.totalprofit.bg",
   phone: "+359892900000",
   phoneDisplay: "+359 892 900 000",
-  email: "office@totalprofit.bg",
+  email: "totalprofitsofia@gmail.com",
   facebook: "https://www.facebook.com/totalprofitbg",
   instagram: "https://www.instagram.com/totalprofitbg/",
   logo: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WEBSITE%20LOGO-dRDyk9idK3ekP1XwkcLI5ZYa5TB5Ba.png",

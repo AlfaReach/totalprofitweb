@@ -122,7 +122,7 @@ export async function POST(request: Request) {
     // the conversion event on a lost lead. Check it explicitly.
     const { data, error } = await resend.emails.send({
       from: "Total Profit <office@totalprofit.bg>",
-      to: ["totalprofitacc@gmail.com", "office@totalprofit.bg"],
+      to: ["totalprofitsofia@gmail.com", "totalprofitacc@gmail.com", "office@totalprofit.bg"],
       subject: `Total Profit: ${safeSubject}`,
       replyTo: emailStr,
       html: `

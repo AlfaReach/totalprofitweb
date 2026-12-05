@@ -76,7 +76,7 @@ export default function PrivacyPolicyPage() {
             </ul>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="tel:+359892900000" className="flex items-center gap-2 font-medium"><Phone className="h-4 w-4" />+359 892 900 000</a>
-              <a href="mailto:office@totalprofit.bg" className="flex items-center gap-2 font-medium"><Mail className="h-4 w-4" />office@totalprofit.bg</a>
+              <a href="mailto:totalprofitsofia@gmail.com" className="flex items-center gap-2 font-medium"><Mail className="h-4 w-4" />totalprofitsofia@gmail.com</a>
             </div>
           </div>
 
@@ -141,7 +141,7 @@ export default function PrivacyPolicyPage() {
               <div className="rounded-xl border border-border bg-secondary/50 p-4"><p className="font-semibold text-sm mb-1">Право на преносимост</p><p className="text-sm text-muted-foreground">Да получите данните в машинно-четим формат.</p></div>
               <div className="rounded-xl border border-border bg-secondary/50 p-4"><p className="font-semibold text-sm mb-1">Право на възражение</p><p className="text-sm text-muted-foreground">Да се противопоставите на обработка въз основа на легитимен интерес.</p></div>
             </div>
-            <p className="text-sm text-muted-foreground mb-2">За упражняване изпратете имейл на <a href="mailto:office@totalprofit.bg" className="font-medium underline">office@totalprofit.bg</a>. Ще отговорим до 30 дни.</p>
+            <p className="text-sm text-muted-foreground mb-2">За упражняване изпратете имейл на <a href="mailto:totalprofitsofia@gmail.com" className="font-medium underline">totalprofitsofia@gmail.com</a>. Ще отговорим до 30 дни.</p>
             <p className="text-sm text-muted-foreground">Жалби: <strong>КЗЛД</strong>, ул. „Проф. Цветан Лазаров“ 2, 1592 София — <a href="https://www.cpdp.bg" target="_blank" rel="noopener noreferrer" className="underline">www.cpdp.bg</a></p>
           </div>
 
@@ -169,8 +169,8 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-xl font-bold mb-2">Имате въпроси относно вашите данни?</h2>
             <p className="text-background/70 mb-6">Свържете се с нас и ще отговорим в рамките на 1 работен ден.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href="mailto:office@totalprofit.bg" className="flex items-center gap-2 font-medium text-background hover:text-background/80">
-                <Mail className="h-4 w-4" />office@totalprofit.bg
+              <a href="mailto:totalprofitsofia@gmail.com" className="flex items-center gap-2 font-medium text-background hover:text-background/80">
+                <Mail className="h-4 w-4" />totalprofitsofia@gmail.com
               </a>
               <span className="hidden sm:block text-background/30">|</span>
               <a href="tel:+359892900000" className="flex items-center gap-2 font-medium text-background hover:text-background/80">
@@ -191,7 +191,7 @@ export default function PrivacyPolicyPage() {
             <div className="flex items-center gap-4 text-sm text-muted-foreground">
               <a href="tel:+359892900000">+359 892 900 000</a>
               <span>|</span>
-              <a href="mailto:office@totalprofit.bg">office@totalprofit.bg</a>
+              <a href="mailto:totalprofitsofia@gmail.com">totalprofitsofia@gmail.com</a>
             </div>
             <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Total Profit</p>
           </div>
